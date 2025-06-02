@@ -8,4 +8,6 @@ How to build:
 1. Go to turbowarp Packager
 2. load the desired project
 3. import my settings / set it up yourself
-> [mobile](https://github.com/aeryli/gamble-core/wiki/Mobile%20Instructions) or [desktop](https://github.com/aeryli/gamble-core/wiki/desktop%20instructions)
+> Continue on the complex [mobile](https://github.com/aeryli/gamble-core/wiki/Mobile%20Instructions) path
+>
+> or... just make a build of the platform you want.
